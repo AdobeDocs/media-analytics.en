@@ -59,8 +59,8 @@ Content tracking is supported on iOS and Android mobile devices.
 ### Event schemas
 
 The Downloaded Content feature is the offline version of the the (standard) online Media Collection API, so the event data that your player batches and sends to the back-end must use the same event schemas that you use when you make online calls. For information on these schemas, see:
-* [Overview;](/help/implementation/media-collection-api/mc-api-overview.md)
-* [Validating event requests](/help/implementation/media-collection-api/mc-api-impl/mc-api-validate-reqs.md)
+* [Overview;](https://developer.adobe.com/analytics-collection-apis/methods/media-collection/)
+* [Validating event requests](https://developer.adobe.com/analytics-collection-apis/methods/media-collection/implementation)
 
 ### Order of events
 

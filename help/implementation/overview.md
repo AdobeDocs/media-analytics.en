@@ -70,7 +70,7 @@ Adobe Analytics-only implementation methods use the Adobe Analytics for Streamin
 
 * **Media Collection APIs:** Because the Media Collection APIs are customizable, they can be used for applications that require custom tracking capabilities and for devices not supported by the Media SDKs. The Media Collection APIs track audio and video events using RESTful HTTP calls. Data is sent to Adobe Analytics.
 
-  For information about using the Media Collection APIs, see [Media Collection APIs](media-collection-api/mc-api-overview.md).
+  For information about using the Media Collection APIs, see [Media Collection APIs](https://developer.adobe.com/analytics-collection-apis/methods/media-collection/).
 
 
 ![Analytics workflow](assets/analytics-implementation.png)

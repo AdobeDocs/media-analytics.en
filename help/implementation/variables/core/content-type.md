@@ -192,6 +192,6 @@ Include `media.contentType` in the `params` object of your `sessionStart` POST r
 }
 ```
 
-See the [Media Collection API sessions reference](/help/implementation/media-collection-api/mc-api-ref/mc-api-sessions-req.md) for the full request structure.
+See the [Media Collection API sessions reference](https://developer.adobe.com/analytics-collection-apis/methods/media-collection/sessions) for the full request structure.
 
 >[!ENDTABS]

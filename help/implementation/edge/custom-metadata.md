@@ -9,7 +9,7 @@ role: User, Admin, Developer
 
 The Experience Edge API allows you to send media custom metadata alongside standard XDM fields in `sessionStart`, `adStart`, and `chapterStart` API events. Media custom metadata sent via the XDM format can be forwarded to both **Adobe Analytics** and **Adobe Experience Platform**.
 
-For Media Collection API implementations, see [Custom metadata support](/help/implementation/media-collection-api/mc-api-impl/mc-api-custom-meta.md).
+For Media Collection API implementations, see [Custom metadata support](https://developer.adobe.com/analytics-collection-apis/methods/media-collection/custom-metadata).
 
 ## Overview
 
@@ -329,6 +329,6 @@ In this example:
 
 >[!MORELIKETHIS]
 >
->* [Media Collection API custom metadata support](/help/implementation/media-collection-api/mc-api-impl/mc-api-custom-meta.md)
+>* [Media Collection API custom metadata support](https://developer.adobe.com/analytics-collection-apis/methods/media-collection/custom-metadata)
 >* [Media Collection Details data type](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/data-types/media-collection-details)
 >* [Data variable mapping for the Adobe Experience Platform Edge Network](https://experienceleague.adobe.com/en/docs/analytics/implementation/aep-edge/data-var-mapping)

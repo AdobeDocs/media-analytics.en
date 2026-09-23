@@ -173,7 +173,7 @@ ADBMobile.media.trackSessionStart(mediaInfo, null);
 
 >[!TAB Roku 2.x]
 
-Downloaded content tracking is not available in the Roku 2.x SDK. To report downloaded media playback, use the [Roku Edge SDK](/help/implementation/edge/roku.md) or the [Media Collection API](/help/implementation/analytics-only/media-collection-api.md).
+Downloaded content tracking is not available in the Roku 2.x SDK. To report downloaded media playback, use the [Roku Edge SDK](/help/implementation/edge/roku.md) or the [Media Collection API](https://developer.adobe.com/analytics-collection-apis/methods/media-collection/implementation).
 
 >[!TAB Media Collection API]
 
@@ -189,6 +189,6 @@ Include `media.downloaded` in the `params` object of your `sessionStart` POST re
 }
 ```
 
-See the [Media Collection API sessions reference](/help/implementation/media-collection-api/mc-api-ref/mc-api-sessions-req.md) for the full request structure.
+See the [Media Collection API sessions reference](https://developer.adobe.com/analytics-collection-apis/methods/media-collection/sessions) for the full request structure.
 
 >[!ENDTABS]

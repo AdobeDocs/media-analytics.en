@@ -163,7 +163,7 @@ For more information, see the [Media Edge API reference](https://developer.adobe
 
 >[!TAB Media SDK JS 3.x]
 
-The Media SDK JS 3.x library defers to the Adobe Visitor API (Identity Service) opt-out state. When a user opts out using the Visitor API, the Media SDK automatically suppresses all tracking calls.
+The Media SDK JS 3.x library defers to the Adobe Visitor ID Service opt-out state. When a user opts out using the ID Service, the Media SDK automatically suppresses all tracking calls.
 
 ```javascript
 var visitor = Visitor.getInstance("YOUR_ORG_ID@AdobeOrg");
@@ -174,7 +174,7 @@ Replace `YOUR_ORG_ID@AdobeOrg` with your organization ID from Adobe Admin Consol
 
 To restore tracking, pass `false` to `setOptOut()`.
 
-For more information, see [Adobe Experience Platform Identity Service](https://experienceleague.adobe.com/docs/id-service/using/home.html).
+For more information, see [Adobe Visitor ID Service](https://experienceleague.adobe.com/en/docs/id-service/using/home).
 
 >[!TAB Chromecast]
 
@@ -246,7 +246,7 @@ For partial opt-outs under CCPA, include opt-out flags in the `params` object of
 * `analytics.optOutServerSideForwarding`: Set to `true` to opt out of data being shared between Adobe Analytics and other Experience Cloud solutions (such as Audience Manager).
 * `analytics.optOutShare`: Set to `true` to opt out of federated data sharing with other Adobe Analytics clients.
 
-For a full list of available parameters, see the [Media Collection API request parameters reference](../implementation/media-collection-api/mc-api-ref/mc-api-req-params.md).
+For a full list of available parameters, see the [Media Collection API request parameters reference](https://developer.adobe.com/analytics-collection-apis/methods/media-collection/parameters).
 
 >[!ENDTABS]
 

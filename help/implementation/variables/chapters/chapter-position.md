@@ -179,6 +179,6 @@ Include `media.chapter.index` in the `params` object of your `chapterStart` POST
 }
 ```
 
-See the [Media Collection API events reference](/help/implementation/media-collection-api/mc-api-ref/mc-api-events-req.md) for the full request structure.
+See the [Media Collection API events reference](https://developer.adobe.com/analytics-collection-apis/methods/media-collection/events) for the full request structure.
 
 >[!ENDTABS]

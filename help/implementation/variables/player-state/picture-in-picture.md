@@ -176,6 +176,6 @@ Send a `stateStart` POST request when picture-in-picture begins, and a `stateEnd
 }
 ```
 
-See the [Media Collection API events reference](/help/implementation/media-collection-api/mc-api-ref/mc-api-events-req.md) for the full request structure.
+See the [Media Collection API events reference](https://developer.adobe.com/analytics-collection-apis/methods/media-collection/events) for the full request structure.
 
 >[!ENDTABS]
