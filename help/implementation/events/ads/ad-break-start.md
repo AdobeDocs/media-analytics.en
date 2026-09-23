@@ -157,7 +157,7 @@ adb.mediaTrackEvent(adb.MEDIA_AD_BREAK_START, adBreakInfo)
 
 >[!TAB Media Collection API]
 
-Send an `adBreakStart` POST to the [events endpoint](/help/implementation/media-collection-api/mc-api-ref/mc-api-events-req.md):
+Send an `adBreakStart` POST to the [events endpoint](https://developer.adobe.com/analytics-collection-apis/methods/media-collection/events):
 
 ```json
 {

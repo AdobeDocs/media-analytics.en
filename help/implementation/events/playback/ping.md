@@ -105,7 +105,7 @@ ADBMobile().mediaUpdatePlayhead(10)
 
 >[!TAB Media Collection API]
 
-Send a `ping` POST to the [events endpoint](/help/implementation/media-collection-api/mc-api-ref/mc-api-events-req.md) on a timer. Do not include a `params` object:
+Send a `ping` POST to the [events endpoint](https://developer.adobe.com/analytics-collection-apis/methods/media-collection/events) on a timer. Do not include a `params` object:
 
 ```json
 {

@@ -169,7 +169,7 @@ adb.mediaTrackSessionStart(mediaInfo, invalid)
 
 >[!TAB Media Collection API]
 
-Send a `sessionStart` POST to the [sessions endpoint](/help/implementation/media-collection-api/mc-api-ref/mc-api-sessions-req.md). The response `Location` header contains the session ID to use in all subsequent event requests.
+Send a `sessionStart` POST to the [sessions endpoint](https://developer.adobe.com/analytics-collection-apis/methods/media-collection/sessions). The response `Location` header contains the session ID to use in all subsequent event requests.
 
 ```json
 {

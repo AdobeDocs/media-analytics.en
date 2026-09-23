@@ -143,7 +143,7 @@ Player state tracking is not available in the Roku 2.x SDK. To track player stat
 
 >[!TAB Media Collection API]
 
-Send a `stateStart` POST to the [events endpoint](/help/implementation/media-collection-api/mc-api-ref/mc-api-events-req.md):
+Send a `stateStart` POST to the [events endpoint](https://developer.adobe.com/analytics-collection-apis/methods/media-collection/events):
 
 ```json
 {

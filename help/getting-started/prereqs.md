@@ -44,11 +44,11 @@ To enable reports in Analytics and to view the content and ad data that you're c
 
    Identity configuration requirements differ depending on your implementation method:
 
-   * **Edge implementations**: Identity is handled through the Adobe Experience Platform Identity namespace configuration. No separate Identity Service setup is required. See [Edge implementation overview](/help/implementation/edge/overview.md) for details.
+   * **Edge implementations**: Identity is handled through the Adobe Experience Platform Identity namespace configuration. No separate Visitor ID Service setup is required. See [Edge implementation overview](/help/implementation/edge/overview.md) for details.
 
-   * **Analytics-only implementations**: The Adobe Experience Platform Identity Service must be enabled to identify visitors consistently across CX Enterprise solutions. The Identity Service assigns a unique, persistent ID to each site visitor and allows that ID to be shared across all CX Enterprise solutions you subscribe to.
+   * **Analytics-only implementations**: The Adobe Visitor ID Service must be enabled to identify visitors consistently across CX Enterprise solutions. The Visitor ID Service assigns a unique, persistent ID to each site visitor and allows that ID to be shared across all CX Enterprise solutions you subscribe to.
 
-     For more information, see the [Adobe Experience Platform Identity Service documentation](https://experienceleague.adobe.com/docs/id-service/using/home.html).
+     For more information, see the [Adobe Visitor ID Service documentation](https://experienceleague.adobe.com/docs/id-service/using/home.html).
 
 1. **View additional prerequisites for your implementation method**
 

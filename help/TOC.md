@@ -140,25 +140,7 @@ sub-product: media analytics
     + [Media Analytics tag extension](/help/implementation/analytics-only/javascript-tags.md)
     + [Chromecast](/help/implementation/analytics-only/chromecast.md)
     + [Roku 2.x](/help/implementation/analytics-only/roku-2x.md)
-    + [Media Collection API](/help/implementation/analytics-only/media-collection-api.md)
-    + Media Collection API reference {#streaming-media-apis}
-      + [Media Collection](implementation/media-collection-api/mc-api-overview.md)
-      + [API Quick Start](implementation/media-collection-api/mc-api-impl/mc-api-quick-start.md)
-      + [Sessions Request](implementation/media-collection-api/mc-api-ref/mc-api-sessions-req.md)
-      + [Events Request](implementation/media-collection-api/mc-api-ref/mc-api-events-req.md)
-      + [Request Parameters](implementation/media-collection-api/mc-api-ref/mc-api-req-params.md)
-      + Implementing the API {#mc-api-impl}
-        + [Setting the HTTP Request Type in Your Player](implementation/media-collection-api/mc-api-impl/mc-api-set-http-req.md)
-        + [Obtaining a Session ID](implementation/media-collection-api/mc-api-impl/mc-api-obtain-sid.md)
-        + [Implementing an Events Request](implementation/media-collection-api/mc-api-impl/mc-api-impl-events-req.md)
-        + [JSON Validation Schemas](implementation/media-collection-api/mc-api-ref/mc-api-json-validation.md)
-        + [Validating Event Requests](implementation/media-collection-api/mc-api-impl/mc-api-validate-reqs.md)
-        + [Sending Ping Events](implementation/media-collection-api/mc-api-impl/mc-api-sed-pings.md)
-        + [Sending QoE Data](implementation/media-collection-api/mc-api-impl/mc-api-sending-qoe.md)
-        + [Custom Metadata Support](implementation/media-collection-api/mc-api-impl/mc-api-custom-meta.md)
-        + [Timeout Conditions](implementation/media-collection-api/mc-api-impl/mc-api-timeout.md)
-        + [Controlling the Order of Events](implementation/media-collection-api/mc-api-impl/mc-api-ctrl-order.md)
-        + [Queueing Events When Sessions Response is Slow](implementation/media-collection-api/mc-api-impl/mc-api-queuing.md)
+  + [Opt-out and privacy settings](implementation/opt-out-privacy.md)
 + Reporting {#reporting}  
   + Set up reporting {#reporting-setup}
     + [Edge implementations](reporting/setup/edge-reporting.md)
@@ -293,8 +275,3 @@ sub-product: media analytics
     + [Timeline: Chapters](use-cases/scenarios/chapter-start-end.md)
     + [Timeline: View to end](use-cases/scenarios/view-to-end-of-content.md)
     + [Timeline: User abandons session](use-cases/scenarios/user-abandons-session.md)
-
-<!--
-Removed from before the Reporting section:
-  + [Opt-out and privacy settings](implementation/opt-out-privacy.md)
--->

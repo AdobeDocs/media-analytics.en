@@ -121,7 +121,7 @@ adb.mediaTrackEvent(adb.MEDIA_AD_COMPLETE)
 
 >[!TAB Media Collection API]
 
-Send an `adComplete` POST to the [events endpoint](/help/implementation/media-collection-api/mc-api-ref/mc-api-events-req.md):
+Send an `adComplete` POST to the [events endpoint](https://developer.adobe.com/analytics-collection-apis/methods/media-collection/events):
 
 ```json
 {
