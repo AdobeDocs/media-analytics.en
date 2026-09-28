@@ -5,7 +5,7 @@ uuid: 0ff591d3-fa99-4123-9e09-c4e71ea1060b
 exl-id: 16b15e03-5581-471f-ab0c-077189dd32d6
 feature: Streaming Media
 role: User, Admin, Developer
-TQID: https://experienceleague.adobe.com/3jO1VR5n4Ft6t1F2y99PlrDoGhada-gV-5mM0o3YzkY
+TQID: 'https://experienceleague.adobe.com/3jO1VR5n4Ft6t1F2y99PlrDoGhada-gV-5mM0o3YzkY'
 product_v2:
   - id: e55547f1-a1ff-40c6-8978-026e40ab7fa4
     internal-label: Analytics
@@ -14,6 +14,11 @@ feature_v2:
     internal-label: Reports
   - id: fd307ce7-56f5-4ee3-af68-a7833ff6e85e
     internal-label: API
+  - id: c153fd90-23e1-4614-81d3-3cc7571227f7
+    internal-label: Analysis Workspace
+subfeature_v2:
+  - id: c9bb7ea6-c04f-4262-b69c-fbb8d91e3559
+    internal-label: Streaming Media
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
