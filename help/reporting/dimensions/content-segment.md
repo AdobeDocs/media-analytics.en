@@ -40,4 +40,4 @@ Content segment is computed by the media backend from the playhead values report
 
 ## Dimension items
 
-Each item is a string range covering the playhead values seen during a session (for example, `[0-5]`, `[5-10]`, `[10-15]`). The granularity is fixed at five minutes.
+Each item is a string range whose bounds are the minimum and maximum playhead values seen during the playback session.
